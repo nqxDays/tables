@@ -1,0 +1,64 @@
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+
+    .sidebar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 60px; /* початкова ширина */
+        background-color: #555;
+        color: white;
+        transition: width 1s;
+        overflow-x: hidden;
+        z-index: 1000;
+    }
+
+
+    .sidebar:hover {
+        width: 200px;
+    }
+
+    .menu-item {
+        padding: 15px;
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        transition: background-color 0.3s;
+    }
+
+    .menu-item img {
+        width: 24px;
+        height: 24px;
+        margin-right: 10px;
+    }
+
+   
+    .menu-item:hover {
+        background-color: #444;
+    }
+
+    
+    .menu-text {
+        opacity: 0;
+        white-space: nowrap;
+        transition: opacity 0.5s;
+    }
+
+    
+    .sidebar:hover .menu-text {
+        opacity: 1;
+    }
+
+
+    .content {
+        margin-left: 60px;
+        padding: 20px;
+    }
+
+    h1 {
+        margin-top: 0;
+    }
